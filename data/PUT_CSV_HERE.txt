@@ -1,0 +1,7 @@
+Download the Kaggle "Telco Customer Churn" dataset:
+https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+
+Unzip it. The file inside is called WA_Fn-UseC_-Telco-Customer-Churn.csv
+Copy it into this folder and rename it to:  telco_churn.csv
+
+(If only one .csv is in this folder the script will also find it automatically.)
